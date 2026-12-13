@@ -1,0 +1,8 @@
+# Used automatically when the exact versions in requirements.txt are not available for this Python.
+fastapi==0.136.3
+uvicorn==0.48.0
+python-multipart==0.0.29
+polars[rtcompat]==1.42.1
+numpy>=1.26,<2.5
+numba>=0.60,<0.67
+lightgbm==4.6.0

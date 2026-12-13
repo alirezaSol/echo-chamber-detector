@@ -1,0 +1,5411 @@
+{
+ "name": "گروه 21",
+ "type": "public_supergroup",
+ "id": 3266626169,
+ "messages": [
+  {
+   "id": 1,
+   "type": "message",
+   "date": "2022-10-22T23:59:39",
+   "date_unixtime": "1666483179",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "قيمت بنزين قراره تغيير كنه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قيمت بنزين قراره تغيير كنه"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "type": "message",
+   "date": "2022-10-23T00:00:40",
+   "date_unixtime": "1666483240",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "اشتباهه قطعي برق تو تهران زياد شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اشتباهه قطعي برق تو تهران زياد شده"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "type": "message",
+   "date": "2022-10-23T00:01:51",
+   "date_unixtime": "1666483311",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "تیم ملی بازی خوبی ارائه داد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تیم ملی بازی خوبی ارائه داد"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "type": "message",
+   "date": "2022-10-23T00:08:56",
+   "date_unixtime": "1666483736",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "💯 ولی خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "💯 ولی خب"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "type": "message",
+   "date": "2022-10-23T00:10:22",
+   "date_unixtime": "1666483822",
+   "from": "کاربر 9",
+   "from_id": "user965157590",
+   "text": "قیمت دلار امروز دوباره بالا رفت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت دلار امروز دوباره بالا رفت"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "type": "message",
+   "date": "2022-10-23T00:11:01",
+   "date_unixtime": "1666483861",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "ولي خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ولي خب"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "type": "message",
+   "date": "2022-10-23T00:12:21",
+   "date_unixtime": "1666483941",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 4,
+   "text": "راستش حرفت به دلم نشست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "راستش حرفت به دلم نشست"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "type": "message",
+   "date": "2022-10-23T00:16:23",
+   "date_unixtime": "1666484183",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "قطعی برق تو تهران زیاد شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قطعی برق تو تهران زیاد شده"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "type": "message",
+   "date": "2022-10-23T00:16:58",
+   "date_unixtime": "1666484218",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "reply_to_message_id": 7,
+   "text": "تیم ملی بازی خوبی ارائه داد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تیم ملی بازی خوبی ارائه داد"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "type": "message",
+   "date": "2022-10-23T00:18:02",
+   "date_unixtime": "1666484282",
+   "from": "کاربر 9",
+   "from_id": "user965157590",
+   "text": "این چه حرفیه تو محله ما هم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این چه حرفیه تو محله ما هم"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "type": "message",
+   "date": "2022-10-23T00:19:31",
+   "date_unixtime": "1666484371",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 4,
+   "text": "باید بیشتر بررسی بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "باید بیشتر بررسی بشه"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "type": "message",
+   "date": "2022-10-23T00:19:50",
+   "date_unixtime": "1666484390",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "text": "این رستوران کیفیتش افت کرده نمیدونم چرا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این رستوران کیفیتش افت کرده نمیدونم چرا"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "type": "message",
+   "date": "2022-10-23T00:20:00",
+   "date_unixtime": "1666484400",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "حالا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "type": "message",
+   "date": "2022-10-23T00:24:33",
+   "date_unixtime": "1666484673",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "به نظرم این تصمیم دولت عجولانه بود",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظرم این تصمیم دولت عجولانه بود"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "type": "message",
+   "date": "2022-10-23T00:25:43",
+   "date_unixtime": "1666484743",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "قیمت خودرو داخلی منطقی نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت خودرو داخلی منطقی نیست"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "type": "message",
+   "date": "2022-10-23T00:27:19",
+   "date_unixtime": "1666484839",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 10,
+   "text": "اجاره خونه ها واقعا سرسام آوره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اجاره خونه ها واقعا سرسام آوره"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "type": "message",
+   "date": "2022-10-23T00:28:08",
+   "date_unixtime": "1666484888",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "باید بیشتر بررسی بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "باید بیشتر بررسی بشه"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "type": "message",
+   "date": "2022-10-23T00:30:26",
+   "date_unixtime": "1666485026",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "حرف حساب سياست خارجي بايد عوض بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حرف حساب سياست خارجي بايد عوض بشه"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "type": "message",
+   "date": "2022-10-23T00:31:29",
+   "date_unixtime": "1666485089",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "reply_to_message_id": 8,
+   "text": "حالا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "type": "message",
+   "date": "2022-10-23T00:31:58",
+   "date_unixtime": "1666485118",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "دیروز تو اخبار دیدم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دیروز تو اخبار دیدم"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "type": "message",
+   "date": "2022-10-23T00:32:30",
+   "date_unixtime": "1666485150",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "این فیلم جدید رو دیدید؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این فیلم جدید رو دیدید؟"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "type": "service",
+   "date": "2022-10-23T00:32:38",
+   "date_unixtime": "1666485158",
+   "actor": "کاربر 8",
+   "actor_id": "user1476842794",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 24,
+   "type": "message",
+   "date": "2022-10-23T00:32:48",
+   "date_unixtime": "1666485168",
+   "from": "کاربر 9",
+   "from_id": "user965157590",
+   "text": "همه دارن درباره ش حرف میزنن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "همه دارن درباره ش حرف میزنن"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "type": "message",
+   "date": "2022-10-23T00:33:07",
+   "date_unixtime": "1666485187",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 16,
+   "text": "این کتاب ارزش خوندن داره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این کتاب ارزش خوندن داره"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "type": "message",
+   "date": "2022-10-23T00:33:56",
+   "date_unixtime": "1666485236",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "یه چیزی بگم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "یه چیزی بگم"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "type": "message",
+   "date": "2022-10-23T00:35:08",
+   "date_unixtime": "1666485308",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "مهاجرت جوونا داره بیشتر میشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مهاجرت جوونا داره بیشتر میشه"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "type": "message",
+   "date": "2022-10-23T00:35:26",
+   "date_unixtime": "1666485326",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "حالا زدی تو خال\nخط دوم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا زدی تو خال\nخط دوم"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "type": "message",
+   "date": "2022-10-23T00:35:31",
+   "date_unixtime": "1666485331",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "کنکور امسال سخت تر از قبل بود",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کنکور امسال سخت تر از قبل بود"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "type": "message",
+   "date": "2022-10-23T00:36:44",
+   "date_unixtime": "1666485404",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "reply_to_message_id": 21,
+   "text": "قیمت خودرو داخلی منطقی نیست نمیدونم چرا منطقی نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت خودرو داخلی منطقی نیست نمیدونم چرا منطقی نیست"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "type": "message",
+   "date": "2022-10-23T00:37:07",
+   "date_unixtime": "1666485427",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "💯 خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "💯 خب"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "type": "message",
+   "date": "2022-10-23T00:37:28",
+   "date_unixtime": "1666485448",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "كاملا موافقم خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "كاملا موافقم خب"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "type": "message",
+   "date": "2022-10-23T00:37:51",
+   "date_unixtime": "1666485471",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "این فیلم جدید رو دیدید؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این فیلم جدید رو دیدید؟"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "type": "message",
+   "date": "2022-10-23T00:38:08",
+   "date_unixtime": "1666485488",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "این رستوران کیفیتش افت کرده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این رستوران کیفیتش افت کرده"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "type": "service",
+   "date": "2022-10-23T00:38:10",
+   "date_unixtime": "1666485490",
+   "actor": "کاربر 3",
+   "actor_id": "user731053079",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 37,
+   "type": "message",
+   "date": "2022-10-23T00:39:42",
+   "date_unixtime": "1666485582",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "قطعی برق تو تهران زیاد شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قطعی برق تو تهران زیاد شده"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "type": "message",
+   "date": "2022-10-23T00:43:03",
+   "date_unixtime": "1666485783",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "سیاست خارجی باید عوض بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سیاست خارجی باید عوض بشه"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "type": "message",
+   "date": "2022-10-23T00:44:10",
+   "date_unixtime": "1666485850",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "منم همینو میگم دانشگاه ها باید مستقل باشن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "منم همینو میگم دانشگاه ها باید مستقل باشن"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "type": "message",
+   "date": "2022-10-23T00:46:02",
+   "date_unixtime": "1666485962",
+   "from": "کاربر 9",
+   "from_id": "user965157590",
+   "reply_to_message_id": 36,
+   "text": "یه چیزی بگم اشتباهه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "یه چیزی بگم اشتباهه"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "type": "message",
+   "date": "2022-10-23T00:49:05",
+   "date_unixtime": "1666486145",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "اجاره خونه ها واقعا سرسام آوره دروغه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اجاره خونه ها واقعا سرسام آوره دروغه"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "type": "message",
+   "date": "2022-10-23T00:51:46",
+   "date_unixtime": "1666486306",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "این کتاب ارزش خوندن داره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این کتاب ارزش خوندن داره"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "type": "message",
+   "date": "2022-10-23T00:51:53",
+   "date_unixtime": "1666486313",
+   "from": "کاربر 9",
+   "from_id": "user965157590",
+   "reply_to_message_id": 31,
+   "text": "دروغه حقوق ها با هزینه ها جور در نمیاد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دروغه حقوق ها با هزینه ها جور در نمیاد"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "type": "message",
+   "date": "2022-10-23T00:53:15",
+   "date_unixtime": "1666486395",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "reply_to_message_id": 30,
+   "text": "کنکور امسال سخت تر از قبل بود",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کنکور امسال سخت تر از قبل بود"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "type": "message",
+   "date": "2022-10-23T00:54:43",
+   "date_unixtime": "1666486483",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قیمت طلا رکورد زد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت طلا رکورد زد"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "type": "message",
+   "date": "2022-10-23T00:55:03",
+   "date_unixtime": "1666486503",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "ولی خب زدی تو خال",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ولی خب زدی تو خال"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "type": "message",
+   "date": "2022-10-23T00:55:34",
+   "date_unixtime": "1666486534",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "به نظر من 👍",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظر من 👍"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "type": "message",
+   "date": "2022-10-23T00:56:19",
+   "date_unixtime": "1666486579",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "چرت راستش",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "چرت راستش"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "type": "message",
+   "date": "2022-10-23T00:57:25",
+   "date_unixtime": "1666486645",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "قیمت طلا رکورد زد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت طلا رکورد زد"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "type": "message",
+   "date": "2022-10-23T00:58:32",
+   "date_unixtime": "1666486712",
+   "from": "کاربر 2",
+   "from_id": "user81610451",
+   "text": "خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خب"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "type": "message",
+   "date": "2022-10-23T01:00:41",
+   "date_unixtime": "1666486841",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "text": "امسال تورم از پارسال هم بيشتر شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امسال تورم از پارسال هم بيشتر شده"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "type": "message",
+   "date": "2022-10-23T01:01:04",
+   "date_unixtime": "1666486864",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "ولی خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ولی خب"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "type": "message",
+   "date": "2022-10-23T02:21:39",
+   "date_unixtime": "1666491699",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "یارانه ها باید هدفمند بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "یارانه ها باید هدفمند بشه"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "type": "message",
+   "date": "2022-10-23T02:22:28",
+   "date_unixtime": "1666491748",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "فکر کنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فکر کنم"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "type": "message",
+   "date": "2022-10-23T02:22:34",
+   "date_unixtime": "1666491754",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 40,
+   "text": "قیمت طلا رکورد زد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت طلا رکورد زد"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "type": "message",
+   "date": "2022-10-23T02:23:57",
+   "date_unixtime": "1666491837",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "امسال تورم از پارسال هم بیشتر شده این راهش نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امسال تورم از پارسال هم بیشتر شده این راهش نیست"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "type": "message",
+   "date": "2022-10-23T02:24:23",
+   "date_unixtime": "1666491863",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "اين موضوع مهميه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اين موضوع مهميه"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "type": "message",
+   "date": "2022-10-23T02:24:36",
+   "date_unixtime": "1666491876",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "reply_to_message_id": 53,
+   "text": "به نظر من",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظر من"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "type": "message",
+   "date": "2022-10-23T02:26:15",
+   "date_unixtime": "1666491975",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "reply_to_message_id": 55,
+   "text": "کنکور امسال سخت تر از قبل بود همینطوره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کنکور امسال سخت تر از قبل بود همینطوره"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "type": "message",
+   "date": "2022-10-23T02:28:14",
+   "date_unixtime": "1666492094",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "قیمت طلا رکورد زد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت طلا رکورد زد"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "type": "message",
+   "date": "2022-10-23T02:28:32",
+   "date_unixtime": "1666492112",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "reply_to_message_id": 49,
+   "text": "یه چیزی بگم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "یه چیزی بگم"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "type": "message",
+   "date": "2022-10-23T02:28:48",
+   "date_unixtime": "1666492128",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "به نظر من",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظر من"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "type": "message",
+   "date": "2022-10-23T02:28:52",
+   "date_unixtime": "1666492132",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": [
+    "حقوق ها با هزینه ها جور در نمیاد هیچ فایده ای نداره ",
+    {
+     "type": "link",
+     "text": "https://t.me/c/63"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حقوق ها با هزینه ها جور در نمیاد هیچ فایده ای نداره "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/c/63"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "type": "message",
+   "date": "2022-10-23T02:30:30",
+   "date_unixtime": "1666492230",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 46,
+   "text": "قیمت طلا رکورد زد موافق نیستم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت طلا رکورد زد موافق نیستم"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "type": "message",
+   "date": "2022-10-23T02:30:34",
+   "date_unixtime": "1666492234",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 60,
+   "text": "امسال تورم از پارسال هم بیشتر شده به نظرم نباید اینکارو کرد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امسال تورم از پارسال هم بیشتر شده به نظرم نباید اینکارو کرد"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "type": "message",
+   "date": "2022-10-23T02:32:33",
+   "date_unixtime": "1666492353",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "reply_to_message_id": 50,
+   "text": "خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خب"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "type": "message",
+   "date": "2022-10-23T02:33:34",
+   "date_unixtime": "1666492414",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "قیمت خودرو داخلی منطقی نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت خودرو داخلی منطقی نیست"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "type": "message",
+   "date": "2022-10-23T02:33:46",
+   "date_unixtime": "1666492426",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "تو محله ما هم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تو محله ما هم"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "type": "message",
+   "date": "2022-10-23T02:33:53",
+   "date_unixtime": "1666492433",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "این قانون جدید به نفع مردمه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این قانون جدید به نفع مردمه"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "type": "message",
+   "date": "2022-10-23T02:34:15",
+   "date_unixtime": "1666492455",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "ولی خب نمیدونم چرا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ولی خب نمیدونم چرا"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "type": "message",
+   "date": "2022-10-23T02:35:52",
+   "date_unixtime": "1666492552",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "text": "حالا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "type": "message",
+   "date": "2022-10-23T02:35:54",
+   "date_unixtime": "1666492554",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "همینطوره خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "همینطوره خب"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "type": "message",
+   "date": "2022-10-23T02:36:31",
+   "date_unixtime": "1666492591",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "امسال تورم از پارسال هم بیشتر شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امسال تورم از پارسال هم بیشتر شده"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "type": "message",
+   "date": "2022-10-23T02:37:05",
+   "date_unixtime": "1666492625",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "این موضوع مهمیه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این موضوع مهمیه"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "type": "message",
+   "date": "2022-10-23T02:39:43",
+   "date_unixtime": "1666492783",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "حالا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "type": "message",
+   "date": "2022-10-23T02:39:59",
+   "date_unixtime": "1666492799",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "reply_to_message_id": 73,
+   "text": "زدی تو خال قیمت خودرو داخلی منطقی نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "زدی تو خال قیمت خودرو داخلی منطقی نیست"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "type": "message",
+   "date": "2022-10-23T02:40:11",
+   "date_unixtime": "1666492811",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "حقوق ها با هزینه ها جور در نمیاد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حقوق ها با هزینه ها جور در نمیاد"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "type": "message",
+   "date": "2022-10-23T02:40:52",
+   "date_unixtime": "1666492852",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "reply_to_message_id": 67,
+   "text": "تو محله ما هم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تو محله ما هم"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "type": "message",
+   "date": "2022-10-23T02:42:43",
+   "date_unixtime": "1666492963",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "این موضوع مهمیه بی پایه ست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این موضوع مهمیه بی پایه ست"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "type": "message",
+   "date": "2022-10-23T02:43:13",
+   "date_unixtime": "1666492993",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "کاملا منطقیه به نظرم این تصمیم دولت عجولانه بود",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کاملا منطقیه به نظرم این تصمیم دولت عجولانه بود"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "type": "message",
+   "date": "2022-10-23T02:46:33",
+   "date_unixtime": "1666493193",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "فکر کنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فکر کنم"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "type": "message",
+   "date": "2022-10-23T02:46:40",
+   "date_unixtime": "1666493200",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "دقیقا همین اتفاق برای منم افتاد قیمت طلا رکورد زد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دقیقا همین اتفاق برای منم افتاد قیمت طلا رکورد زد"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "type": "message",
+   "date": "2022-10-23T02:48:36",
+   "date_unixtime": "1666493316",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "حالا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "type": "message",
+   "date": "2022-10-23T02:48:43",
+   "date_unixtime": "1666493323",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 75,
+   "text": "این ویدیو رو حتما ببینید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این ویدیو رو حتما ببینید"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "type": "message",
+   "date": "2022-10-23T02:49:01",
+   "date_unixtime": "1666493341",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "این موضوع مهمیه منطقی نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این موضوع مهمیه منطقی نیست"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "type": "message",
+   "date": "2022-10-23T02:49:07",
+   "date_unixtime": "1666493347",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": [
+    "حقوق ها با هزينه ها جور در نمياد 💯 ",
+    {
+     "type": "link",
+     "text": "https://t.me/c/87"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حقوق ها با هزينه ها جور در نمياد 💯 "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/c/87"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "type": "message",
+   "date": "2022-10-23T02:49:58",
+   "date_unixtime": "1666493398",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "👍 اين كتاب ارزش خوندن داره هيچ فايده اي نداره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "👍 اين كتاب ارزش خوندن داره هيچ فايده اي نداره"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "type": "message",
+   "date": "2022-10-23T02:50:12",
+   "date_unixtime": "1666493412",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قيمت بنزين قراره تغيير كنه موافقم گفت \"قبول نیست\" \\ ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قيمت بنزين قراره تغيير كنه موافقم گفت \"قبول نیست\" \\ "
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "type": "message",
+   "date": "2022-10-23T02:51:16",
+   "date_unixtime": "1666493476",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "شاید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "شاید"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "type": "message",
+   "date": "2022-10-23T02:52:49",
+   "date_unixtime": "1666493569",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "سیاست خارجی باید عوض بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سیاست خارجی باید عوض بشه"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "type": "message",
+   "date": "2022-10-23T02:53:20",
+   "date_unixtime": "1666493600",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": [
+    "هوای تهران امروز خیلی آلوده ست ",
+    {
+     "type": "link",
+     "text": "https://t.me/c/92"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هوای تهران امروز خیلی آلوده ست "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/c/92"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "type": "message",
+   "date": "2022-10-23T02:54:22",
+   "date_unixtime": "1666493662",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "ولی خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ولی خب"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "type": "message",
+   "date": "2022-10-23T02:54:50",
+   "date_unixtime": "1666493690",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "مزخرف منبعش رو هم گذاشتن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مزخرف منبعش رو هم گذاشتن"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "type": "message",
+   "date": "2022-10-23T02:55:19",
+   "date_unixtime": "1666493719",
+   "from": "کاربر 9",
+   "from_id": "user965157590",
+   "text": "ببین کی همچین چیزی گفته",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ببین کی همچین چیزی گفته"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "type": "message",
+   "date": "2022-10-23T02:56:07",
+   "date_unixtime": "1666493767",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "width": 1280,
+   "height": 720,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 97,
+   "type": "message",
+   "date": "2022-10-23T02:57:41",
+   "date_unixtime": "1666493861",
+   "from": "کاربر 2",
+   "from_id": "user81610451",
+   "text": "کنکور امسال سخت تر از قبل بود",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کنکور امسال سخت تر از قبل بود"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "type": "message",
+   "date": "2022-10-23T02:58:02",
+   "date_unixtime": "1666493882",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "واقعا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واقعا"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "type": "message",
+   "date": "2022-10-23T02:59:54",
+   "date_unixtime": "1666493994",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "دانشگاه ها باید مستقل باشن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دانشگاه ها باید مستقل باشن"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "type": "message",
+   "date": "2022-10-23T03:02:01",
+   "date_unixtime": "1666494121",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "این موضوع مهمیه به نظرم نباید اینکارو کرد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این موضوع مهمیه به نظرم نباید اینکارو کرد"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "type": "message",
+   "date": "2022-10-23T03:02:33",
+   "date_unixtime": "1666494153",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "تو محله ما هم نمیدونم چرا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تو محله ما هم نمیدونم چرا"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "type": "message",
+   "date": "2022-10-23T03:05:03",
+   "date_unixtime": "1666494303",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "قیمت خودرو داخلی منطقی نیست نمیدونم چرا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت خودرو داخلی منطقی نیست نمیدونم چرا"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "type": "message",
+   "date": "2022-10-23T03:06:35",
+   "date_unixtime": "1666494395",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "text": "قیمت بنزین قراره تغییر کنه منم همینو میگم\nخط دوم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت بنزین قراره تغییر کنه منم همینو میگم\nخط دوم"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "type": "message",
+   "date": "2022-10-23T03:06:40",
+   "date_unixtime": "1666494400",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خب"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "type": "message",
+   "date": "2022-10-23T03:06:41",
+   "date_unixtime": "1666494401",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "reply_to_message_id": 87,
+   "text": "یه چیزی بگم حق با شماست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "یه چیزی بگم حق با شماست"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "type": "message",
+   "date": "2022-10-23T04:38:59",
+   "date_unixtime": "1666499939",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "width": 1280,
+   "height": 720,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 107,
+   "type": "message",
+   "date": "2022-10-23T04:40:01",
+   "date_unixtime": "1666500001",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "مهاجرت جوونا داره بیشتر میشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مهاجرت جوونا داره بیشتر میشه"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "type": "message",
+   "date": "2022-10-23T04:40:12",
+   "date_unixtime": "1666500012",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "شاید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "شاید"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "type": "message",
+   "date": "2022-10-23T04:40:56",
+   "date_unixtime": "1666500056",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "درسته راستش",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "درسته راستش"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "type": "message",
+   "date": "2022-10-23T04:40:57",
+   "date_unixtime": "1666500057",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "قیمت بنزین قراره تغییر کنه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت بنزین قراره تغییر کنه"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "type": "message",
+   "date": "2022-10-23T04:43:56",
+   "date_unixtime": "1666500236",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "reply_to_message_id": 110,
+   "text": "از تجربه خودم میگم این راهش نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "از تجربه خودم میگم این راهش نیست"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "type": "message",
+   "date": "2022-10-23T04:44:27",
+   "date_unixtime": "1666500267",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "مهاجرت جوونا داره بیشتر میشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مهاجرت جوونا داره بیشتر میشه"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "type": "message",
+   "date": "2022-10-23T04:44:30",
+   "date_unixtime": "1666500270",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "از کجا آوردی شاید اینو قبول نمیکنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "از کجا آوردی شاید اینو قبول نمیکنم"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "type": "message",
+   "date": "2022-10-23T04:45:16",
+   "date_unixtime": "1666500316",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خب"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "type": "message",
+   "date": "2022-10-23T04:45:59",
+   "date_unixtime": "1666500359",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "یه چیزی بگم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "یه چیزی بگم"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "type": "message",
+   "date": "2022-10-23T04:47:03",
+   "date_unixtime": "1666500423",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "این ویدیو رو حتما ببینید اینو قبول نمیکنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این ویدیو رو حتما ببینید اینو قبول نمیکنم"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "type": "message",
+   "date": "2022-10-23T04:48:02",
+   "date_unixtime": "1666500482",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "این کتاب ارزش خوندن داره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این کتاب ارزش خوندن داره"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "type": "message",
+   "date": "2022-10-23T04:48:33",
+   "date_unixtime": "1666500513",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "حالا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "type": "message",
+   "date": "2022-10-23T04:49:20",
+   "date_unixtime": "1666500560",
+   "from": "کاربر 9",
+   "from_id": "user965157590",
+   "text": "فکر کنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فکر کنم"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "type": "message",
+   "date": "2022-10-23T04:49:20",
+   "date_unixtime": "1666500560",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "منبعش رو هم گذاشتن ولی اینطوری نمیشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "منبعش رو هم گذاشتن ولی اینطوری نمیشه"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "type": "message",
+   "date": "2022-10-23T04:59:53",
+   "date_unixtime": "1666501193",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "تیم ملی بازی خوبی ارائه داد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تیم ملی بازی خوبی ارائه داد"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "type": "message",
+   "date": "2022-10-23T04:59:56",
+   "date_unixtime": "1666501196",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "این موضوع مهمیه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این موضوع مهمیه"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "type": "message",
+   "date": "2022-10-23T05:00:10",
+   "date_unixtime": "1666501210",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "اشتباهه شاید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اشتباهه شاید"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "type": "message",
+   "date": "2022-10-23T05:01:49",
+   "date_unixtime": "1666501309",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "reply_to_message_id": 114,
+   "text": "این قانون جدید به نفع مردمه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این قانون جدید به نفع مردمه"
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "type": "message",
+   "date": "2022-10-23T05:01:54",
+   "date_unixtime": "1666501314",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "text": "منبعش رو هم گذاشتن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "منبعش رو هم گذاشتن"
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "type": "message",
+   "date": "2022-10-23T05:02:05",
+   "date_unixtime": "1666501325",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "منبعش رو هم گذاشتن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "منبعش رو هم گذاشتن"
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "type": "message",
+   "date": "2022-10-23T05:02:12",
+   "date_unixtime": "1666501332",
+   "from": "کاربر 2",
+   "from_id": "user81610451",
+   "reply_to_message_id": 121,
+   "text": "حقوق ها با هزینه ها جور در نمیاد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حقوق ها با هزینه ها جور در نمیاد"
+    }
+   ]
+  },
+  {
+   "id": 128,
+   "type": "message",
+   "date": "2022-10-23T05:02:43",
+   "date_unixtime": "1666501363",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "قيمت دلار امروز دوباره بالا رفت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قيمت دلار امروز دوباره بالا رفت"
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "type": "message",
+   "date": "2022-10-23T05:02:51",
+   "date_unixtime": "1666501371",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "آره راستش این راهش نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "آره راستش این راهش نیست"
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "type": "message",
+   "date": "2022-10-23T05:03:13",
+   "date_unixtime": "1666501393",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "به نظرم این تصمیم دولت عجولانه بود",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظرم این تصمیم دولت عجولانه بود"
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "type": "message",
+   "date": "2022-10-23T05:04:05",
+   "date_unixtime": "1666501445",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "text": "قیمت طلا رکورد زد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت طلا رکورد زد"
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "type": "message",
+   "date": "2022-10-23T05:05:06",
+   "date_unixtime": "1666501506",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "سیاست خارجی باید عوض بشه اینو قبول نمیکنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سیاست خارجی باید عوض بشه اینو قبول نمیکنم"
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "type": "message",
+   "date": "2022-10-23T05:05:20",
+   "date_unixtime": "1666501520",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قیمت طلا رکورد زد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت طلا رکورد زد"
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "type": "message",
+   "date": "2022-10-23T05:06:31",
+   "date_unixtime": "1666501591",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "ببین",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ببین"
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "type": "message",
+   "date": "2022-10-23T05:07:20",
+   "date_unixtime": "1666501640",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 117,
+   "text": "دقیقا این رستوران کیفیتش افت کرده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دقیقا این رستوران کیفیتش افت کرده"
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "type": "message",
+   "date": "2022-10-23T05:07:48",
+   "date_unixtime": "1666501668",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "منم همینو میگم هوای تهران امروز خیلی آلوده ست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "منم همینو میگم هوای تهران امروز خیلی آلوده ست"
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "type": "message",
+   "date": "2022-10-23T05:08:05",
+   "date_unixtime": "1666501685",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "reply_to_message_id": 135,
+   "text": "امسال تورم از پارسال هم بیشتر شده موافقم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امسال تورم از پارسال هم بیشتر شده موافقم"
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "type": "message",
+   "date": "2022-10-23T05:10:12",
+   "date_unixtime": "1666501812",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "reply_to_message_id": 123,
+   "text": "دقیقا همین اتفاق برای منم افتاد قیمت دلار امروز دوباره بالا رفت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دقیقا همین اتفاق برای منم افتاد قیمت دلار امروز دوباره بالا رفت"
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "type": "message",
+   "date": "2022-10-23T05:12:22",
+   "date_unixtime": "1666501942",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "تيم ملي بازي خوبي ارائه داد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تيم ملي بازي خوبي ارائه داد"
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "type": "message",
+   "date": "2022-10-23T05:12:29",
+   "date_unixtime": "1666501949",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "reply_to_message_id": 124,
+   "text": "یه چیزی بگم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "یه چیزی بگم"
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "type": "message",
+   "date": "2022-10-23T05:13:16",
+   "date_unixtime": "1666501996",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "ولی خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ولی خب"
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "type": "message",
+   "date": "2022-10-23T05:13:30",
+   "date_unixtime": "1666502010",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "👎 اینترنت این روزا خیلی کنده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "👎 اینترنت این روزا خیلی کنده"
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "type": "message",
+   "date": "2022-10-23T05:13:45",
+   "date_unixtime": "1666502025",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 127,
+   "text": "حالا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا"
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "type": "message",
+   "date": "2022-10-23T05:13:52",
+   "date_unixtime": "1666502032",
+   "from": "کاربر 2",
+   "from_id": "user81610451",
+   "reply_to_message_id": 137,
+   "text": "راستش",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "راستش"
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "type": "message",
+   "date": "2022-10-23T05:14:47",
+   "date_unixtime": "1666502087",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "همه دارن درباره ش حرف میزنن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "همه دارن درباره ش حرف میزنن"
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "type": "message",
+   "date": "2022-10-23T05:16:21",
+   "date_unixtime": "1666502181",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "بازار بورس این هفته خیلی نوسان داشت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بازار بورس این هفته خیلی نوسان داشت"
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "type": "message",
+   "date": "2022-10-23T05:17:15",
+   "date_unixtime": "1666502235",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "reply_to_message_id": 144,
+   "text": "منبعش رو هم گذاشتن نمیدونم چرا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "منبعش رو هم گذاشتن نمیدونم چرا"
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "type": "message",
+   "date": "2022-10-23T05:18:01",
+   "date_unixtime": "1666502281",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "دیروز تو اخبار دیدم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دیروز تو اخبار دیدم"
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "type": "message",
+   "date": "2022-10-23T05:18:32",
+   "date_unixtime": "1666502312",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "مهاجرت جوونا داره بیشتر میشه نخیر",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مهاجرت جوونا داره بیشتر میشه نخیر"
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "type": "message",
+   "date": "2022-10-23T05:18:37",
+   "date_unixtime": "1666502317",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "مدیریت شهری باید پاسخگو باشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مدیریت شهری باید پاسخگو باشه"
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "type": "message",
+   "date": "2022-10-23T05:18:40",
+   "date_unixtime": "1666502320",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "فكر كنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فكر كنم"
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "type": "message",
+   "date": "2022-10-23T05:19:04",
+   "date_unixtime": "1666502344",
+   "from": "کاربر 9",
+   "from_id": "user965157590",
+   "text": "واقعا نميدونم چرا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واقعا نميدونم چرا"
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "type": "message",
+   "date": "2022-10-23T05:19:07",
+   "date_unixtime": "1666502347",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "فکر کنم موافقم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فکر کنم موافقم"
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "type": "message",
+   "date": "2022-10-23T05:19:26",
+   "date_unixtime": "1666502366",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "reply_to_message_id": 146,
+   "text": "باید بیشتر بررسی بشه دقیقا همین اتفاق برای منم افتاد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "باید بیشتر بررسی بشه دقیقا همین اتفاق برای منم افتاد"
+    }
+   ]
+  },
+  {
+   "id": 156,
+   "type": "message",
+   "date": "2022-10-23T05:20:26",
+   "date_unixtime": "1666502426",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "کاملا موافقم راستش به نظرم نباید اینکارو کرد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کاملا موافقم راستش به نظرم نباید اینکارو کرد"
+    }
+   ]
+  },
+  {
+   "id": 158,
+   "type": "message",
+   "date": "2022-10-23T05:21:20",
+   "date_unixtime": "1666502480",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "راستش",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "راستش"
+    }
+   ]
+  },
+  {
+   "id": 159,
+   "type": "message",
+   "date": "2022-10-23T05:21:23",
+   "date_unixtime": "1666502483",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "reply_to_message_id": 143,
+   "text": "این ویدیو رو حتما ببینید منطقی نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این ویدیو رو حتما ببینید منطقی نیست"
+    }
+   ]
+  },
+  {
+   "id": 160,
+   "type": "message",
+   "date": "2022-10-23T05:23:29",
+   "date_unixtime": "1666502609",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "موافق نیستم این رستوران کیفیتش افت کرده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "موافق نیستم این رستوران کیفیتش افت کرده"
+    }
+   ]
+  },
+  {
+   "id": 161,
+   "type": "message",
+   "date": "2022-10-23T05:24:07",
+   "date_unixtime": "1666502647",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "text": "باید بیشتر بررسی بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "باید بیشتر بررسی بشه"
+    }
+   ]
+  },
+  {
+   "id": 162,
+   "type": "message",
+   "date": "2022-10-23T05:24:32",
+   "date_unixtime": "1666502672",
+   "from": "کاربر 9",
+   "from_id": "user965157590",
+   "text": "واقعا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واقعا"
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "type": "message",
+   "date": "2022-10-23T05:24:49",
+   "date_unixtime": "1666502689",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "دروغه این ویدیو رو حتما ببینید اینو قبول نمیکنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دروغه این ویدیو رو حتما ببینید اینو قبول نمیکنم"
+    }
+   ]
+  },
+  {
+   "id": 164,
+   "type": "message",
+   "date": "2022-10-23T05:24:57",
+   "date_unixtime": "1666502697",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "فکر کنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فکر کنم"
+    }
+   ]
+  },
+  {
+   "id": 165,
+   "type": "message",
+   "date": "2022-10-23T05:25:19",
+   "date_unixtime": "1666502719",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "این موضوع مهمیه از کجا آوردی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این موضوع مهمیه از کجا آوردی"
+    }
+   ]
+  },
+  {
+   "id": 166,
+   "type": "message",
+   "date": "2022-10-23T05:25:39",
+   "date_unixtime": "1666502739",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قیمت دلار امروز دوباره بالا رفت\nخط دوم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت دلار امروز دوباره بالا رفت\nخط دوم"
+    }
+   ]
+  },
+  {
+   "id": 167,
+   "type": "message",
+   "date": "2022-10-23T05:26:34",
+   "date_unixtime": "1666502794",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "text": "این فیلم جدید رو دیدید؟ هیچ فایده ای نداره خوب گفتی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این فیلم جدید رو دیدید؟ هیچ فایده ای نداره خوب گفتی"
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "type": "message",
+   "date": "2022-10-23T05:26:39",
+   "date_unixtime": "1666502799",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "بی پایه ست این موضوع مهمیه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بی پایه ست این موضوع مهمیه"
+    }
+   ]
+  },
+  {
+   "id": 169,
+   "type": "message",
+   "date": "2022-10-23T05:27:08",
+   "date_unixtime": "1666502828",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "اين موضوع مهميه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اين موضوع مهميه"
+    }
+   ]
+  },
+  {
+   "id": 170,
+   "type": "message",
+   "date": "2022-10-23T05:27:55",
+   "date_unixtime": "1666502875",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "دانشگاه ها باید مستقل باشن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دانشگاه ها باید مستقل باشن"
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "type": "message",
+   "date": "2022-10-23T05:28:13",
+   "date_unixtime": "1666502893",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "قطعی برق تو تهران زیاد شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قطعی برق تو تهران زیاد شده"
+    }
+   ]
+  },
+  {
+   "id": 172,
+   "type": "message",
+   "date": "2022-10-23T05:28:18",
+   "date_unixtime": "1666502898",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 163,
+   "text": "این فیلم جدید رو دیدید؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این فیلم جدید رو دیدید؟"
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "type": "message",
+   "date": "2022-10-23T05:28:18",
+   "date_unixtime": "1666502898",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "هر کسی یه نظری داره آفرین",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هر کسی یه نظری داره آفرین"
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "type": "message",
+   "date": "2022-10-23T05:28:19",
+   "date_unixtime": "1666502899",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "reply_to_message_id": 163,
+   "text": "از تجربه خودم میگم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "از تجربه خودم میگم"
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "type": "message",
+   "date": "2022-10-23T05:29:58",
+   "date_unixtime": "1666502998",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "حقوق ها با هزینه ها جور در نمیاد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حقوق ها با هزینه ها جور در نمیاد"
+    }
+   ]
+  },
+  {
+   "id": 177,
+   "type": "message",
+   "date": "2022-10-23T05:30:41",
+   "date_unixtime": "1666503041",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "منبعش رو هم گذاشتن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "منبعش رو هم گذاشتن"
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "type": "message",
+   "date": "2022-10-23T06:40:04",
+   "date_unixtime": "1666507204",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "قیمت دلار امروز دوباره بالا رفت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت دلار امروز دوباره بالا رفت"
+    }
+   ]
+  },
+  {
+   "id": 179,
+   "type": "message",
+   "date": "2022-10-23T06:40:11",
+   "date_unixtime": "1666507211",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "reply_to_message_id": 177,
+   "text": "به نظرم این تصمیم دولت عجولانه بود",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظرم این تصمیم دولت عجولانه بود"
+    }
+   ]
+  },
+  {
+   "id": 180,
+   "type": "message",
+   "date": "2022-10-23T06:40:21",
+   "date_unixtime": "1666507221",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "reply_to_message_id": 176,
+   "text": "هوای تهران امروز خیلی آلوده ست هیچ فایده ای نداره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هوای تهران امروز خیلی آلوده ست هیچ فایده ای نداره"
+    }
+   ]
+  },
+  {
+   "id": 181,
+   "type": "message",
+   "date": "2022-10-23T06:40:55",
+   "date_unixtime": "1666507255",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قیمت بنزین قراره تغییر کنه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت بنزین قراره تغییر کنه"
+    }
+   ]
+  },
+  {
+   "id": 182,
+   "type": "message",
+   "date": "2022-10-23T06:41:19",
+   "date_unixtime": "1666507279",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "واقعا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واقعا"
+    }
+   ]
+  },
+  {
+   "id": 183,
+   "type": "message",
+   "date": "2022-10-23T06:41:30",
+   "date_unixtime": "1666507290",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "reply_to_message_id": 166,
+   "text": "اينترنت اين روزا خيلي كنده دقيقا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اينترنت اين روزا خيلي كنده دقيقا"
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "type": "message",
+   "date": "2022-10-23T06:41:32",
+   "date_unixtime": "1666507292",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": [
+    "شاید ",
+    {
+     "type": "link",
+     "text": "https://t.me/c/184"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "شاید "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/c/184"
+    }
+   ]
+  },
+  {
+   "id": 185,
+   "type": "message",
+   "date": "2022-10-23T06:41:49",
+   "date_unixtime": "1666507309",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "text": "اینترنت این روزا خیلی کنده هیچ فایده ای نداره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اینترنت این روزا خیلی کنده هیچ فایده ای نداره"
+    }
+   ]
+  },
+  {
+   "id": 186,
+   "type": "message",
+   "date": "2022-10-23T06:42:19",
+   "date_unixtime": "1666507339",
+   "from": "کاربر 2",
+   "from_id": "user81610451",
+   "text": "امسال تورم از پارسال هم بیشتر شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امسال تورم از پارسال هم بیشتر شده"
+    }
+   ]
+  },
+  {
+   "id": 187,
+   "type": "message",
+   "date": "2022-10-23T06:42:33",
+   "date_unixtime": "1666507353",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "این موضوع مهمیه گفت \"قبول نیست\" \\ ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این موضوع مهمیه گفت \"قبول نیست\" \\ "
+    }
+   ]
+  },
+  {
+   "id": 188,
+   "type": "message",
+   "date": "2022-10-23T06:43:12",
+   "date_unixtime": "1666507392",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "👎 حالا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "👎 حالا"
+    }
+   ]
+  },
+  {
+   "id": 189,
+   "type": "message",
+   "date": "2022-10-23T06:44:11",
+   "date_unixtime": "1666507451",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "width": 1280,
+   "height": 720,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 190,
+   "type": "message",
+   "date": "2022-10-23T06:45:03",
+   "date_unixtime": "1666507503",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": [
+    "مديريت شهري بايد پاسخگو باشه ",
+    {
+     "type": "link",
+     "text": "https://t.me/c/190"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مديريت شهري بايد پاسخگو باشه "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/c/190"
+    }
+   ]
+  },
+  {
+   "id": 191,
+   "type": "message",
+   "date": "2022-10-23T06:45:23",
+   "date_unixtime": "1666507523",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "حالا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا"
+    }
+   ]
+  },
+  {
+   "id": 192,
+   "type": "message",
+   "date": "2022-10-23T06:45:28",
+   "date_unixtime": "1666507528",
+   "from": "کاربر 2",
+   "from_id": "user81610451",
+   "text": "خوب گفتی بازار بورس این هفته خیلی نوسان داشت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خوب گفتی بازار بورس این هفته خیلی نوسان داشت"
+    }
+   ]
+  },
+  {
+   "id": 193,
+   "type": "message",
+   "date": "2022-10-23T06:45:40",
+   "date_unixtime": "1666507540",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "قیمت دلار امروز دوباره بالا رفت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت دلار امروز دوباره بالا رفت"
+    }
+   ]
+  },
+  {
+   "id": 194,
+   "type": "message",
+   "date": "2022-10-23T06:47:30",
+   "date_unixtime": "1666507650",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "راستش باهات هم نظرم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "راستش باهات هم نظرم"
+    }
+   ]
+  },
+  {
+   "id": 195,
+   "type": "message",
+   "date": "2022-10-23T06:47:50",
+   "date_unixtime": "1666507670",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "شاید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "شاید"
+    }
+   ]
+  },
+  {
+   "id": 196,
+   "type": "message",
+   "date": "2022-10-23T06:48:36",
+   "date_unixtime": "1666507716",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "reply_to_message_id": 181,
+   "text": "👍 این کتاب ارزش خوندن داره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "👍 این کتاب ارزش خوندن داره"
+    }
+   ]
+  },
+  {
+   "id": 197,
+   "type": "message",
+   "date": "2022-10-23T06:48:44",
+   "date_unixtime": "1666507724",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قيمت بنزين قراره تغيير كنه نميدونم چرا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قيمت بنزين قراره تغيير كنه نميدونم چرا"
+    }
+   ]
+  },
+  {
+   "id": 198,
+   "type": "message",
+   "date": "2022-10-23T06:49:18",
+   "date_unixtime": "1666507758",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "بايد بيشتر بررسي بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بايد بيشتر بررسي بشه"
+    }
+   ]
+  },
+  {
+   "id": 199,
+   "type": "message",
+   "date": "2022-10-23T06:49:29",
+   "date_unixtime": "1666507769",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "اجاره خونه ها واقعا سرسام آوره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اجاره خونه ها واقعا سرسام آوره"
+    }
+   ]
+  },
+  {
+   "id": 200,
+   "type": "message",
+   "date": "2022-10-23T06:49:53",
+   "date_unixtime": "1666507793",
+   "from": "کاربر 9",
+   "from_id": "user965157590",
+   "text": "موافق نیستم قیمت خودرو داخلی منطقی نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "موافق نیستم قیمت خودرو داخلی منطقی نیست"
+    }
+   ]
+  },
+  {
+   "id": 201,
+   "type": "message",
+   "date": "2022-10-23T06:49:56",
+   "date_unixtime": "1666507796",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "درسته این رستوران کیفیتش افت کرده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "درسته این رستوران کیفیتش افت کرده"
+    }
+   ]
+  },
+  {
+   "id": 202,
+   "type": "message",
+   "date": "2022-10-23T06:50:57",
+   "date_unixtime": "1666507857",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "خودتم میدونی که اینطوری نمیشه تو محله ما هم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خودتم میدونی که اینطوری نمیشه تو محله ما هم"
+    }
+   ]
+  },
+  {
+   "id": 203,
+   "type": "message",
+   "date": "2022-10-23T06:51:38",
+   "date_unixtime": "1666507898",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "کنکور امسال سخت تر از قبل بود اینو قبول نمیکنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کنکور امسال سخت تر از قبل بود اینو قبول نمیکنم"
+    }
+   ]
+  },
+  {
+   "id": 204,
+   "type": "message",
+   "date": "2022-10-23T06:51:46",
+   "date_unixtime": "1666507906",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "ولی خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ولی خب"
+    }
+   ]
+  },
+  {
+   "id": 205,
+   "type": "message",
+   "date": "2022-10-23T06:51:46",
+   "date_unixtime": "1666507906",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "امسال تورم از پارسال هم بیشتر شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امسال تورم از پارسال هم بیشتر شده"
+    }
+   ]
+  },
+  {
+   "id": 206,
+   "type": "message",
+   "date": "2022-10-23T06:52:01",
+   "date_unixtime": "1666507921",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "یه چیزی بگم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "یه چیزی بگم"
+    }
+   ]
+  },
+  {
+   "id": 208,
+   "type": "message",
+   "date": "2022-10-23T06:52:43",
+   "date_unixtime": "1666507963",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "reply_to_message_id": 190,
+   "text": "اجاره خونه ها واقعا سرسام آوره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اجاره خونه ها واقعا سرسام آوره"
+    }
+   ]
+  },
+  {
+   "id": 209,
+   "type": "message",
+   "date": "2022-10-23T06:56:13",
+   "date_unixtime": "1666508173",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "ولی خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ولی خب"
+    }
+   ]
+  },
+  {
+   "id": 210,
+   "type": "message",
+   "date": "2022-10-23T06:56:21",
+   "date_unixtime": "1666508181",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "هوای تهران امروز خیلی آلوده ست نخیر",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هوای تهران امروز خیلی آلوده ست نخیر"
+    }
+   ]
+  },
+  {
+   "id": 211,
+   "type": "message",
+   "date": "2022-10-23T06:57:15",
+   "date_unixtime": "1666508235",
+   "from": "کاربر 2",
+   "from_id": "user81610451",
+   "text": "ولي خب نميدونم چرا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ولي خب نميدونم چرا"
+    }
+   ]
+  },
+  {
+   "id": 212,
+   "type": "message",
+   "date": "2022-10-23T06:58:16",
+   "date_unixtime": "1666508296",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "این رستوران کیفیتش افت کرده به نظرم نباید اینکارو کرد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این رستوران کیفیتش افت کرده به نظرم نباید اینکارو کرد"
+    }
+   ]
+  },
+  {
+   "id": 213,
+   "type": "message",
+   "date": "2022-10-23T06:59:14",
+   "date_unixtime": "1666508354",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 208,
+   "text": "باید بیشتر بررسی بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "باید بیشتر بررسی بشه"
+    }
+   ]
+  },
+  {
+   "id": 214,
+   "type": "message",
+   "date": "2022-10-23T07:00:35",
+   "date_unixtime": "1666508435",
+   "from": "کاربر 2",
+   "from_id": "user81610451",
+   "text": "قیمت طلا رکورد زد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت طلا رکورد زد"
+    }
+   ]
+  },
+  {
+   "id": 215,
+   "type": "message",
+   "date": "2022-10-23T07:02:12",
+   "date_unixtime": "1666508532",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "text": "تو محله ما هم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تو محله ما هم"
+    }
+   ]
+  },
+  {
+   "id": 216,
+   "type": "message",
+   "date": "2022-10-23T07:02:46",
+   "date_unixtime": "1666508566",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "reply_to_message_id": 211,
+   "text": "اجاره خونه ها واقعا سرسام آوره این راهش نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اجاره خونه ها واقعا سرسام آوره این راهش نیست"
+    }
+   ]
+  },
+  {
+   "id": 217,
+   "type": "message",
+   "date": "2022-10-23T07:02:48",
+   "date_unixtime": "1666508568",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "تو محله ما هم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تو محله ما هم"
+    }
+   ]
+  },
+  {
+   "id": 218,
+   "type": "message",
+   "date": "2022-10-23T07:03:15",
+   "date_unixtime": "1666508595",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "امسال تورم از پارسال هم بیشتر شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امسال تورم از پارسال هم بیشتر شده"
+    }
+   ]
+  },
+  {
+   "id": 219,
+   "type": "message",
+   "date": "2022-10-23T07:06:05",
+   "date_unixtime": "1666508765",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "به نظر من نمیدونم چرا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظر من نمیدونم چرا"
+    }
+   ]
+  },
+  {
+   "id": 220,
+   "type": "message",
+   "date": "2022-10-23T07:06:11",
+   "date_unixtime": "1666508771",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "فکر کنم اینو قبول نمیکنم موافقم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فکر کنم اینو قبول نمیکنم موافقم"
+    }
+   ]
+  },
+  {
+   "id": 221,
+   "type": "message",
+   "date": "2022-10-23T07:07:12",
+   "date_unixtime": "1666508832",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "reply_to_message_id": 205,
+   "text": [
+    "قیمت دلار امروز دوباره بالا رفت ",
+    {
+     "type": "link",
+     "text": "https://t.me/c/221"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت دلار امروز دوباره بالا رفت "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/c/221"
+    }
+   ]
+  },
+  {
+   "id": 222,
+   "type": "message",
+   "date": "2022-10-23T07:07:28",
+   "date_unixtime": "1666508848",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "به نظرم این تصمیم دولت عجولانه بود",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظرم این تصمیم دولت عجولانه بود"
+    }
+   ]
+  },
+  {
+   "id": 223,
+   "type": "message",
+   "date": "2022-10-23T07:09:26",
+   "date_unixtime": "1666508966",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "مهاجرت جوونا داره بیشتر میشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مهاجرت جوونا داره بیشتر میشه"
+    }
+   ]
+  },
+  {
+   "id": 225,
+   "type": "message",
+   "date": "2022-10-23T07:09:57",
+   "date_unixtime": "1666508997",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "دیروز تو اخبار دیدم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دیروز تو اخبار دیدم"
+    }
+   ]
+  },
+  {
+   "id": 226,
+   "type": "message",
+   "date": "2022-10-23T07:10:10",
+   "date_unixtime": "1666509010",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "کاملا موافقم مدیریت شهری باید پاسخگو باشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کاملا موافقم مدیریت شهری باید پاسخگو باشه"
+    }
+   ]
+  },
+  {
+   "id": 227,
+   "type": "message",
+   "date": "2022-10-23T07:10:37",
+   "date_unixtime": "1666509037",
+   "from": "کاربر 2",
+   "from_id": "user81610451",
+   "text": "خب گفت \"قبول نیست\" \\ ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خب گفت \"قبول نیست\" \\ "
+    }
+   ]
+  },
+  {
+   "id": 228,
+   "type": "message",
+   "date": "2022-10-23T07:11:59",
+   "date_unixtime": "1666509119",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "مهاجرت جوونا داره بیشتر میشه درست میگی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مهاجرت جوونا داره بیشتر میشه درست میگی"
+    }
+   ]
+  },
+  {
+   "id": 229,
+   "type": "message",
+   "date": "2022-10-23T07:13:26",
+   "date_unixtime": "1666509206",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "شاید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "شاید"
+    }
+   ]
+  },
+  {
+   "id": 230,
+   "type": "message",
+   "date": "2022-10-23T07:13:55",
+   "date_unixtime": "1666509235",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "بازار بورس این هفته خیلی نوسان داشت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بازار بورس این هفته خیلی نوسان داشت"
+    }
+   ]
+  },
+  {
+   "id": 231,
+   "type": "message",
+   "date": "2022-10-23T07:14:32",
+   "date_unixtime": "1666509272",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 218,
+   "text": [
+    "قطعی برق تو تهران زیاد شده ",
+    {
+     "type": "link",
+     "text": "https://t.me/c/231"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قطعی برق تو تهران زیاد شده "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/c/231"
+    }
+   ]
+  },
+  {
+   "id": 232,
+   "type": "message",
+   "date": "2022-10-23T07:14:49",
+   "date_unixtime": "1666509289",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "reply_to_message_id": 225,
+   "text": "تو محله ما هم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تو محله ما هم"
+    }
+   ]
+  },
+  {
+   "id": 233,
+   "type": "message",
+   "date": "2022-10-23T07:15:11",
+   "date_unixtime": "1666509311",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 225,
+   "text": "اجاره خونه ها واقعا سرسام آوره کی همچین چیزی گفته",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اجاره خونه ها واقعا سرسام آوره کی همچین چیزی گفته"
+    }
+   ]
+  },
+  {
+   "id": 234,
+   "type": "message",
+   "date": "2022-10-23T07:16:36",
+   "date_unixtime": "1666509396",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 215,
+   "text": "این ویدیو رو حتما ببینید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این ویدیو رو حتما ببینید"
+    }
+   ]
+  },
+  {
+   "id": 235,
+   "type": "message",
+   "date": "2022-10-23T07:20:19",
+   "date_unixtime": "1666509619",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "هوای تهران امروز خیلی آلوده ست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هوای تهران امروز خیلی آلوده ست"
+    }
+   ]
+  },
+  {
+   "id": 236,
+   "type": "message",
+   "date": "2022-10-23T07:20:35",
+   "date_unixtime": "1666509635",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "راستش به نظرم نباید اینکارو کرد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "راستش به نظرم نباید اینکارو کرد"
+    }
+   ]
+  },
+  {
+   "id": 237,
+   "type": "message",
+   "date": "2022-10-23T07:21:49",
+   "date_unixtime": "1666509709",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "reply_to_message_id": 227,
+   "text": "سیاست خارجی باید عوض بشه اینو قبول نمیکنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سیاست خارجی باید عوض بشه اینو قبول نمیکنم"
+    }
+   ]
+  },
+  {
+   "id": 238,
+   "type": "message",
+   "date": "2022-10-23T07:22:05",
+   "date_unixtime": "1666509725",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 225,
+   "text": "منبعش رو هم گذاشتن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "منبعش رو هم گذاشتن"
+    }
+   ]
+  },
+  {
+   "id": 239,
+   "type": "message",
+   "date": "2022-10-23T07:22:10",
+   "date_unixtime": "1666509730",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قیمت طلا رکورد زد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت طلا رکورد زد"
+    }
+   ]
+  },
+  {
+   "id": 240,
+   "type": "message",
+   "date": "2022-10-23T07:22:32",
+   "date_unixtime": "1666509752",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": [
+    "مدیریت شهری باید پاسخگو باشه ",
+    {
+     "type": "link",
+     "text": "https://t.me/c/240"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مدیریت شهری باید پاسخگو باشه "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/c/240"
+    }
+   ]
+  },
+  {
+   "id": 241,
+   "type": "message",
+   "date": "2022-10-23T07:22:42",
+   "date_unixtime": "1666509762",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "تو محله ما هم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تو محله ما هم"
+    }
+   ]
+  },
+  {
+   "id": 242,
+   "type": "message",
+   "date": "2022-10-23T07:23:01",
+   "date_unixtime": "1666509781",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "reply_to_message_id": 234,
+   "text": "واقعا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واقعا"
+    }
+   ]
+  },
+  {
+   "id": 243,
+   "type": "message",
+   "date": "2022-10-23T07:23:41",
+   "date_unixtime": "1666509821",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "تیم ملی بازی خوبی ارائه داد درست میگی\nخط دوم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تیم ملی بازی خوبی ارائه داد درست میگی\nخط دوم"
+    }
+   ]
+  },
+  {
+   "id": 244,
+   "type": "message",
+   "date": "2022-10-23T07:23:55",
+   "date_unixtime": "1666509835",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "کنکور امسال سخت تر از قبل بود",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کنکور امسال سخت تر از قبل بود"
+    }
+   ]
+  },
+  {
+   "id": 245,
+   "type": "message",
+   "date": "2022-10-23T07:25:09",
+   "date_unixtime": "1666509909",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "reply_to_message_id": 240,
+   "text": "شایعه این رستوران کیفیتش افت کرده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "شایعه این رستوران کیفیتش افت کرده"
+    }
+   ]
+  },
+  {
+   "id": 246,
+   "type": "message",
+   "date": "2022-10-23T07:25:18",
+   "date_unixtime": "1666509918",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "reply_to_message_id": 244,
+   "text": "بايد بيشتر بررسي بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بايد بيشتر بررسي بشه"
+    }
+   ]
+  },
+  {
+   "id": 247,
+   "type": "message",
+   "date": "2022-10-23T07:25:27",
+   "date_unixtime": "1666509927",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "قطعی برق تو تهران زیاد شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قطعی برق تو تهران زیاد شده"
+    }
+   ]
+  },
+  {
+   "id": 248,
+   "type": "message",
+   "date": "2022-10-23T07:26:08",
+   "date_unixtime": "1666509968",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "reply_to_message_id": 234,
+   "text": "این ویدیو رو حتما ببینید این راهش نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این ویدیو رو حتما ببینید این راهش نیست"
+    }
+   ]
+  },
+  {
+   "id": 249,
+   "type": "message",
+   "date": "2022-10-23T07:26:10",
+   "date_unixtime": "1666509970",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "امسال تورم از پارسال هم بیشتر شده منم همینو میگم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امسال تورم از پارسال هم بیشتر شده منم همینو میگم"
+    }
+   ]
+  },
+  {
+   "id": 250,
+   "type": "message",
+   "date": "2022-10-23T07:26:40",
+   "date_unixtime": "1666510000",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "امسال تورم از پارسال هم بیشتر شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امسال تورم از پارسال هم بیشتر شده"
+    }
+   ]
+  },
+  {
+   "id": 251,
+   "type": "message",
+   "date": "2022-10-23T07:26:55",
+   "date_unixtime": "1666510015",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "reply_to_message_id": 249,
+   "text": "فكر كنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فكر كنم"
+    }
+   ]
+  },
+  {
+   "id": 252,
+   "type": "message",
+   "date": "2022-10-23T07:28:47",
+   "date_unixtime": "1666510127",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قیمت خودرو داخلی منطقی نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت خودرو داخلی منطقی نیست"
+    }
+   ]
+  },
+  {
+   "id": 253,
+   "type": "message",
+   "date": "2022-10-23T07:29:16",
+   "date_unixtime": "1666510156",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "واقعا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واقعا"
+    }
+   ]
+  },
+  {
+   "id": 254,
+   "type": "message",
+   "date": "2022-10-23T07:29:41",
+   "date_unixtime": "1666510181",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "هوای تهران امروز خیلی آلوده ست آره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هوای تهران امروز خیلی آلوده ست آره"
+    }
+   ]
+  },
+  {
+   "id": 255,
+   "type": "message",
+   "date": "2022-10-23T07:30:21",
+   "date_unixtime": "1666510221",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "راستش",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "راستش"
+    }
+   ]
+  },
+  {
+   "id": 256,
+   "type": "message",
+   "date": "2022-10-23T07:30:42",
+   "date_unixtime": "1666510242",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "دقیقا خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دقیقا خب"
+    }
+   ]
+  },
+  {
+   "id": 257,
+   "type": "message",
+   "date": "2022-10-23T07:31:21",
+   "date_unixtime": "1666510281",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "قیمت طلا رکورد زد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت طلا رکورد زد"
+    }
+   ]
+  },
+  {
+   "id": 259,
+   "type": "message",
+   "date": "2022-10-23T07:32:50",
+   "date_unixtime": "1666510370",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "هوای تهران امروز خیلی آلوده ست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هوای تهران امروز خیلی آلوده ست"
+    }
+   ]
+  },
+  {
+   "id": 260,
+   "type": "message",
+   "date": "2022-10-23T07:33:06",
+   "date_unixtime": "1666510386",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "مهاجرت جوونا داره بیشتر میشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مهاجرت جوونا داره بیشتر میشه"
+    }
+   ]
+  },
+  {
+   "id": 261,
+   "type": "message",
+   "date": "2022-10-23T07:33:58",
+   "date_unixtime": "1666510438",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "حالا اینو قبول نمیکنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا اینو قبول نمیکنم"
+    }
+   ]
+  },
+  {
+   "id": 262,
+   "type": "message",
+   "date": "2022-10-23T07:34:13",
+   "date_unixtime": "1666510453",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "سیاست خارجی باید عوض بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سیاست خارجی باید عوض بشه"
+    }
+   ]
+  },
+  {
+   "id": 263,
+   "type": "message",
+   "date": "2022-10-23T07:34:22",
+   "date_unixtime": "1666510462",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "قیمت طلا رکورد زد بی پایه ست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت طلا رکورد زد بی پایه ست"
+    }
+   ]
+  },
+  {
+   "id": 264,
+   "type": "message",
+   "date": "2022-10-23T07:35:04",
+   "date_unixtime": "1666510504",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 251,
+   "text": "به نظر من",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظر من"
+    }
+   ]
+  },
+  {
+   "id": 265,
+   "type": "message",
+   "date": "2022-10-23T07:36:28",
+   "date_unixtime": "1666510588",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "واقعا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واقعا"
+    }
+   ]
+  },
+  {
+   "id": 266,
+   "type": "message",
+   "date": "2022-10-23T07:37:47",
+   "date_unixtime": "1666510667",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "همه دارن درباره ش حرف میزنن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "همه دارن درباره ش حرف میزنن"
+    }
+   ]
+  },
+  {
+   "id": 267,
+   "type": "message",
+   "date": "2022-10-23T07:37:48",
+   "date_unixtime": "1666510668",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "حالا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا"
+    }
+   ]
+  },
+  {
+   "id": 268,
+   "type": "message",
+   "date": "2022-10-23T12:24:06",
+   "date_unixtime": "1666527846",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "text": "امسال تورم از پارسال هم بیشتر شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امسال تورم از پارسال هم بیشتر شده"
+    }
+   ]
+  },
+  {
+   "id": 269,
+   "type": "message",
+   "date": "2022-10-23T12:24:36",
+   "date_unixtime": "1666527876",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "هر کسی یه نظری داره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هر کسی یه نظری داره"
+    }
+   ]
+  },
+  {
+   "id": 270,
+   "type": "message",
+   "date": "2022-10-23T12:24:54",
+   "date_unixtime": "1666527894",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 265,
+   "text": "واقعا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واقعا"
+    }
+   ]
+  },
+  {
+   "id": 271,
+   "type": "message",
+   "date": "2022-10-23T22:10:53",
+   "date_unixtime": "1666563053",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "حقوق ها با هزينه ها جور در نمياد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حقوق ها با هزينه ها جور در نمياد"
+    }
+   ]
+  },
+  {
+   "id": 272,
+   "type": "message",
+   "date": "2022-10-23T22:11:24",
+   "date_unixtime": "1666563084",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 257,
+   "text": "این ویدیو رو حتما ببینید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این ویدیو رو حتما ببینید"
+    }
+   ]
+  },
+  {
+   "id": 273,
+   "type": "message",
+   "date": "2022-10-23T22:14:32",
+   "date_unixtime": "1666563272",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "هر کسی یه نظری داره اینو قبول نمیکنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هر کسی یه نظری داره اینو قبول نمیکنم"
+    }
+   ]
+  },
+  {
+   "id": 274,
+   "type": "message",
+   "date": "2022-10-23T22:14:55",
+   "date_unixtime": "1666563295",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "دیروز تو اخبار دیدم این راهش نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دیروز تو اخبار دیدم این راهش نیست"
+    }
+   ]
+  },
+  {
+   "id": 275,
+   "type": "message",
+   "date": "2022-10-23T22:15:59",
+   "date_unixtime": "1666563359",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "reply_to_message_id": 270,
+   "text": "حالا آره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا آره"
+    }
+   ]
+  },
+  {
+   "id": 276,
+   "type": "message",
+   "date": "2022-10-23T22:16:01",
+   "date_unixtime": "1666563361",
+   "from": "کاربر 2",
+   "from_id": "user81610451",
+   "reply_to_message_id": 271,
+   "text": "به نظرم این تصمیم دولت عجولانه بود",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظرم این تصمیم دولت عجولانه بود"
+    }
+   ]
+  },
+  {
+   "id": 277,
+   "type": "message",
+   "date": "2022-10-23T22:16:20",
+   "date_unixtime": "1666563380",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "width": 1280,
+   "height": 720,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 278,
+   "type": "message",
+   "date": "2022-10-23T22:16:53",
+   "date_unixtime": "1666563413",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "فکر کنم آفرین",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فکر کنم آفرین"
+    }
+   ]
+  },
+  {
+   "id": 279,
+   "type": "message",
+   "date": "2022-10-23T22:17:37",
+   "date_unixtime": "1666563457",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "باهات هم نظرم راستش",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "باهات هم نظرم راستش"
+    }
+   ]
+  },
+  {
+   "id": 280,
+   "type": "message",
+   "date": "2022-10-23T22:17:44",
+   "date_unixtime": "1666563464",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "ولی خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ولی خب"
+    }
+   ]
+  },
+  {
+   "id": 281,
+   "type": "message",
+   "date": "2022-10-23T22:18:55",
+   "date_unixtime": "1666563535",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": [
+    "همه دارن درباره ش حرف میزنن اشتباهه ",
+    {
+     "type": "link",
+     "text": "https://t.me/c/281"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "همه دارن درباره ش حرف میزنن اشتباهه "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/c/281"
+    }
+   ]
+  },
+  {
+   "id": 282,
+   "type": "message",
+   "date": "2022-10-23T22:19:47",
+   "date_unixtime": "1666563587",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "این چه حرفیه سیاست خارجی باید عوض بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این چه حرفیه سیاست خارجی باید عوض بشه"
+    }
+   ]
+  },
+  {
+   "id": 283,
+   "type": "message",
+   "date": "2022-10-23T22:20:45",
+   "date_unixtime": "1666563645",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "reply_to_message_id": 276,
+   "text": "حرفت به دلم نشست دانشگاه ها باید مستقل باشن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حرفت به دلم نشست دانشگاه ها باید مستقل باشن"
+    }
+   ]
+  },
+  {
+   "id": 284,
+   "type": "message",
+   "date": "2022-10-23T22:23:36",
+   "date_unixtime": "1666563816",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "reply_to_message_id": 270,
+   "text": "این ویدیو رو حتما ببینید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این ویدیو رو حتما ببینید"
+    }
+   ]
+  },
+  {
+   "id": 285,
+   "type": "message",
+   "date": "2022-10-24T03:27:45",
+   "date_unixtime": "1666582065",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "بازار بورس این هفته خیلی نوسان داشت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بازار بورس این هفته خیلی نوسان داشت"
+    }
+   ]
+  },
+  {
+   "id": 286,
+   "type": "message",
+   "date": "2022-10-24T03:27:52",
+   "date_unixtime": "1666582072",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "کاملا منطقیه خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کاملا منطقیه خب"
+    }
+   ]
+  },
+  {
+   "id": 287,
+   "type": "message",
+   "date": "2022-10-24T03:27:53",
+   "date_unixtime": "1666582073",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "👍 فكر كنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "👍 فكر كنم"
+    }
+   ]
+  },
+  {
+   "id": 288,
+   "type": "message",
+   "date": "2022-10-24T04:39:39",
+   "date_unixtime": "1666586379",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "دانشگاه ها باید مستقل باشن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دانشگاه ها باید مستقل باشن"
+    }
+   ]
+  },
+  {
+   "id": 289,
+   "type": "message",
+   "date": "2022-10-24T04:43:48",
+   "date_unixtime": "1666586628",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "شاید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "شاید"
+    }
+   ]
+  },
+  {
+   "id": 290,
+   "type": "message",
+   "date": "2022-10-24T04:43:59",
+   "date_unixtime": "1666586639",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "موافقم این ویدیو رو حتما ببینید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "موافقم این ویدیو رو حتما ببینید"
+    }
+   ]
+  },
+  {
+   "id": 291,
+   "type": "message",
+   "date": "2022-10-24T04:44:38",
+   "date_unixtime": "1666586678",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قیمت بنزین قراره تغییر کنه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت بنزین قراره تغییر کنه"
+    }
+   ]
+  },
+  {
+   "id": 292,
+   "type": "message",
+   "date": "2022-10-24T04:44:48",
+   "date_unixtime": "1666586688",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "👎 همه دارن درباره ش حرف میزنن اینو قبول نمیکنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "👎 همه دارن درباره ش حرف میزنن اینو قبول نمیکنم"
+    }
+   ]
+  },
+  {
+   "id": 293,
+   "type": "message",
+   "date": "2022-10-24T04:46:28",
+   "date_unixtime": "1666586788",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "امسال تورم از پارسال هم بیشتر شده ولی اینطوری نمیشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امسال تورم از پارسال هم بیشتر شده ولی اینطوری نمیشه"
+    }
+   ]
+  },
+  {
+   "id": 294,
+   "type": "message",
+   "date": "2022-10-24T04:47:41",
+   "date_unixtime": "1666586861",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "ولی خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ولی خب"
+    }
+   ]
+  },
+  {
+   "id": 295,
+   "type": "message",
+   "date": "2022-10-24T04:48:23",
+   "date_unixtime": "1666586903",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 292,
+   "text": "دقیقا ببین",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دقیقا ببین"
+    }
+   ]
+  },
+  {
+   "id": 296,
+   "type": "message",
+   "date": "2022-10-24T04:48:25",
+   "date_unixtime": "1666586905",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "هر كسي يه نظري داره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هر كسي يه نظري داره"
+    }
+   ]
+  },
+  {
+   "id": 297,
+   "type": "message",
+   "date": "2022-10-24T04:52:06",
+   "date_unixtime": "1666587126",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "reply_to_message_id": 281,
+   "text": "شاید منم تجربه مشابه دارم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "شاید منم تجربه مشابه دارم"
+    }
+   ]
+  },
+  {
+   "id": 299,
+   "type": "message",
+   "date": "2022-10-24T04:53:12",
+   "date_unixtime": "1666587192",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "یه چیزی بگم موافق نیستم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "یه چیزی بگم موافق نیستم"
+    }
+   ]
+  },
+  {
+   "id": 300,
+   "type": "message",
+   "date": "2022-10-24T04:54:08",
+   "date_unixtime": "1666587248",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "قطعی برق تو تهران زیاد شده همینطوره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قطعی برق تو تهران زیاد شده همینطوره"
+    }
+   ]
+  },
+  {
+   "id": 301,
+   "type": "message",
+   "date": "2022-10-24T04:54:47",
+   "date_unixtime": "1666587287",
+   "from": "کاربر 9",
+   "from_id": "user965157590",
+   "reply_to_message_id": 286,
+   "text": "هر کسی یه نظری داره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هر کسی یه نظری داره"
+    }
+   ]
+  },
+  {
+   "id": 302,
+   "type": "message",
+   "date": "2022-10-24T04:55:52",
+   "date_unixtime": "1666587352",
+   "from": "کاربر 8",
+   "from_id": "user1476842794",
+   "text": "سیاست خارجی باید عوض بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سیاست خارجی باید عوض بشه"
+    }
+   ]
+  },
+  {
+   "id": 303,
+   "type": "message",
+   "date": "2022-10-24T04:56:03",
+   "date_unixtime": "1666587363",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "reply_to_message_id": 287,
+   "text": "دانشگاه ها باید مستقل باشن همینطوره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دانشگاه ها باید مستقل باشن همینطوره"
+    }
+   ]
+  },
+  {
+   "id": 305,
+   "type": "message",
+   "date": "2022-10-24T04:56:45",
+   "date_unixtime": "1666587405",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "دیروز تو اخبار دیدم هیچ فایده ای نداره مخالفم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دیروز تو اخبار دیدم هیچ فایده ای نداره مخالفم"
+    }
+   ]
+  },
+  {
+   "id": 306,
+   "type": "message",
+   "date": "2022-10-24T04:57:08",
+   "date_unixtime": "1666587428",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قیمت خودرو داخلی منطقی نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت خودرو داخلی منطقی نیست"
+    }
+   ]
+  },
+  {
+   "id": 307,
+   "type": "message",
+   "date": "2022-10-24T04:57:29",
+   "date_unixtime": "1666587449",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 297,
+   "text": "حالا نميدونم چرا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا نميدونم چرا"
+    }
+   ]
+  },
+  {
+   "id": 308,
+   "type": "message",
+   "date": "2022-10-24T04:57:35",
+   "date_unixtime": "1666587455",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "اجاره خونه ها واقعا سرسام آوره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اجاره خونه ها واقعا سرسام آوره"
+    }
+   ]
+  },
+  {
+   "id": 309,
+   "type": "message",
+   "date": "2022-10-24T04:58:34",
+   "date_unixtime": "1666587514",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "واقعا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واقعا"
+    }
+   ]
+  },
+  {
+   "id": 310,
+   "type": "message",
+   "date": "2022-10-24T04:59:58",
+   "date_unixtime": "1666587598",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "به نظر من گفت \"قبول نیست\" \\ ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظر من گفت \"قبول نیست\" \\ "
+    }
+   ]
+  },
+  {
+   "id": 311,
+   "type": "message",
+   "date": "2022-10-24T05:00:09",
+   "date_unixtime": "1666587609",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "دمت گرم واقعا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دمت گرم واقعا"
+    }
+   ]
+  },
+  {
+   "id": 312,
+   "type": "message",
+   "date": "2022-10-24T05:00:20",
+   "date_unixtime": "1666587620",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "تو محله ما هم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تو محله ما هم"
+    }
+   ]
+  },
+  {
+   "id": 313,
+   "type": "message",
+   "date": "2022-10-24T05:01:54",
+   "date_unixtime": "1666587714",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "reply_to_message_id": 308,
+   "text": "حقوق ها با هزینه ها جور در نمیاد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حقوق ها با هزینه ها جور در نمیاد"
+    }
+   ]
+  },
+  {
+   "id": 314,
+   "type": "message",
+   "date": "2022-10-24T05:03:14",
+   "date_unixtime": "1666587794",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "ببین",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ببین"
+    }
+   ]
+  },
+  {
+   "id": 315,
+   "type": "message",
+   "date": "2022-10-24T05:03:16",
+   "date_unixtime": "1666587796",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 296,
+   "text": "واقعا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واقعا"
+    }
+   ]
+  },
+  {
+   "id": 316,
+   "type": "message",
+   "date": "2022-10-24T05:06:33",
+   "date_unixtime": "1666587993",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "هوای تهران امروز خیلی آلوده ست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هوای تهران امروز خیلی آلوده ست"
+    }
+   ]
+  },
+  {
+   "id": 317,
+   "type": "message",
+   "date": "2022-10-24T05:06:44",
+   "date_unixtime": "1666588004",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "خب 👍",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خب 👍"
+    }
+   ]
+  },
+  {
+   "id": 318,
+   "type": "message",
+   "date": "2022-10-24T05:07:09",
+   "date_unixtime": "1666588029",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "reply_to_message_id": 311,
+   "text": "قیمت بنزین قراره تغییر کنه اینو قبول نمیکنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت بنزین قراره تغییر کنه اینو قبول نمیکنم"
+    }
+   ]
+  },
+  {
+   "id": 319,
+   "type": "message",
+   "date": "2022-10-24T05:11:02",
+   "date_unixtime": "1666588262",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "هر کسی یه نظری داره به نظرم نباید اینکارو کرد شایعه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هر کسی یه نظری داره به نظرم نباید اینکارو کرد شایعه"
+    }
+   ]
+  },
+  {
+   "id": 320,
+   "type": "message",
+   "date": "2022-10-24T05:11:42",
+   "date_unixtime": "1666588302",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "reply_to_message_id": 302,
+   "text": "شاید\nخط دوم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "شاید\nخط دوم"
+    }
+   ]
+  },
+  {
+   "id": 321,
+   "type": "message",
+   "date": "2022-10-24T05:13:22",
+   "date_unixtime": "1666588402",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "مهاجرت جوونا داره بیشتر میشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مهاجرت جوونا داره بیشتر میشه"
+    }
+   ]
+  },
+  {
+   "id": 322,
+   "type": "message",
+   "date": "2022-10-24T05:13:38",
+   "date_unixtime": "1666588418",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "reply_to_message_id": 315,
+   "text": "این موضوع مهمیه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این موضوع مهمیه"
+    }
+   ]
+  },
+  {
+   "id": 323,
+   "type": "message",
+   "date": "2022-10-24T05:13:53",
+   "date_unixtime": "1666588433",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "به نظر من",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظر من"
+    }
+   ]
+  },
+  {
+   "id": 324,
+   "type": "message",
+   "date": "2022-10-24T05:14:28",
+   "date_unixtime": "1666588468",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "reply_to_message_id": 317,
+   "text": "درسته این فیلم جدید رو دیدید؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "درسته این فیلم جدید رو دیدید؟"
+    }
+   ]
+  },
+  {
+   "id": 325,
+   "type": "message",
+   "date": "2022-10-24T05:14:31",
+   "date_unixtime": "1666588471",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "این موضوع مهمیه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این موضوع مهمیه"
+    }
+   ]
+  },
+  {
+   "id": 327,
+   "type": "message",
+   "date": "2022-10-24T05:14:48",
+   "date_unixtime": "1666588488",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "یه چیزی بگم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "یه چیزی بگم"
+    }
+   ]
+  },
+  {
+   "id": 328,
+   "type": "message",
+   "date": "2022-10-24T05:14:53",
+   "date_unixtime": "1666588493",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قطعی برق تو تهران زیاد شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قطعی برق تو تهران زیاد شده"
+    }
+   ]
+  },
+  {
+   "id": 329,
+   "type": "message",
+   "date": "2022-10-24T07:22:53",
+   "date_unixtime": "1666596173",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "بازار بورس این هفته خیلی نوسان داشت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بازار بورس این هفته خیلی نوسان داشت"
+    }
+   ]
+  },
+  {
+   "id": 330,
+   "type": "message",
+   "date": "2022-10-24T07:23:41",
+   "date_unixtime": "1666596221",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "text": "قطعی برق تو تهران زیاد شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قطعی برق تو تهران زیاد شده"
+    }
+   ]
+  },
+  {
+   "id": 331,
+   "type": "message",
+   "date": "2022-10-24T09:37:54",
+   "date_unixtime": "1666604274",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "حقوق ها با هزینه ها جور در نمیاد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حقوق ها با هزینه ها جور در نمیاد"
+    }
+   ]
+  },
+  {
+   "id": 332,
+   "type": "message",
+   "date": "2022-10-24T09:38:55",
+   "date_unixtime": "1666604335",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "همه دارن درباره ش حرف میزنن ولی اینطوری نمیشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "همه دارن درباره ش حرف میزنن ولی اینطوری نمیشه"
+    }
+   ]
+  },
+  {
+   "id": 333,
+   "type": "message",
+   "date": "2022-10-24T09:39:23",
+   "date_unixtime": "1666604363",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 318,
+   "text": "اجاره خونه ها واقعا سرسام آوره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اجاره خونه ها واقعا سرسام آوره"
+    }
+   ]
+  },
+  {
+   "id": 334,
+   "type": "message",
+   "date": "2022-10-24T09:40:58",
+   "date_unixtime": "1666604458",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "ديروز تو اخبار ديدم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ديروز تو اخبار ديدم"
+    }
+   ]
+  },
+  {
+   "id": 335,
+   "type": "service",
+   "date": "2022-10-24T09:41:03",
+   "date_unixtime": "1666604463",
+   "actor": "کاربر 1",
+   "actor_id": "user1191565686",
+   "action": "join_group_by_link",
+   "inviter": "Group",
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 336,
+   "type": "message",
+   "date": "2022-10-24T09:41:22",
+   "date_unixtime": "1666604482",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "یه چیزی بگم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "یه چیزی بگم"
+    }
+   ]
+  },
+  {
+   "id": 337,
+   "type": "message",
+   "date": "2022-10-24T09:42:27",
+   "date_unixtime": "1666604547",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "منم تجربه مشابه دارم بازار بورس این هفته خیلی نوسان داشت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "منم تجربه مشابه دارم بازار بورس این هفته خیلی نوسان داشت"
+    }
+   ]
+  },
+  {
+   "id": 338,
+   "type": "message",
+   "date": "2022-10-24T09:43:04",
+   "date_unixtime": "1666604584",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قیمت بنزین قراره تغییر کنه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت بنزین قراره تغییر کنه"
+    }
+   ]
+  },
+  {
+   "id": 339,
+   "type": "message",
+   "date": "2022-10-24T09:43:33",
+   "date_unixtime": "1666604613",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "کاملا موافقم امسال تورم از پارسال هم بیشتر شده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کاملا موافقم امسال تورم از پارسال هم بیشتر شده"
+    }
+   ]
+  },
+  {
+   "id": 340,
+   "type": "message",
+   "date": "2022-10-24T09:43:39",
+   "date_unixtime": "1666604619",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": "این قانون جدید به نفع مردمه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این قانون جدید به نفع مردمه"
+    }
+   ]
+  },
+  {
+   "id": 341,
+   "type": "message",
+   "date": "2022-10-24T09:46:45",
+   "date_unixtime": "1666604805",
+   "from": "کاربر 2",
+   "from_id": "user81610451",
+   "text": "ببین",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ببین"
+    }
+   ]
+  },
+  {
+   "id": 342,
+   "type": "message",
+   "date": "2022-10-24T09:46:46",
+   "date_unixtime": "1666604806",
+   "from": "کاربر 4",
+   "from_id": "user961671887",
+   "text": [
+    "حقوق ها با هزینه ها جور در نمیاد ",
+    {
+     "type": "link",
+     "text": "https://t.me/c/342"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حقوق ها با هزینه ها جور در نمیاد "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/c/342"
+    }
+   ]
+  },
+  {
+   "id": 343,
+   "type": "message",
+   "date": "2022-10-24T09:47:00",
+   "date_unixtime": "1666604820",
+   "from": "کاربر 1",
+   "from_id": "user1191565686",
+   "text": "این رستوران کیفیتش افت کرده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این رستوران کیفیتش افت کرده"
+    }
+   ]
+  },
+  {
+   "id": 344,
+   "type": "message",
+   "date": "2022-10-24T09:47:28",
+   "date_unixtime": "1666604848",
+   "from": "کاربر 7",
+   "from_id": "user4078265699",
+   "reply_to_message_id": 332,
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "width": 1280,
+   "height": 720,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 345,
+   "type": "message",
+   "date": "2022-10-24T09:48:17",
+   "date_unixtime": "1666604897",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "باید بیشتر بررسی بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "باید بیشتر بررسی بشه"
+    }
+   ]
+  },
+  {
+   "id": 346,
+   "type": "message",
+   "date": "2022-10-24T09:49:09",
+   "date_unixtime": "1666604949",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "text": "این موضوع مهمیه اینو قبول نمیکنم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این موضوع مهمیه اینو قبول نمیکنم"
+    }
+   ]
+  },
+  {
+   "id": 347,
+   "type": "message",
+   "date": "2022-10-24T09:49:16",
+   "date_unixtime": "1666604956",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "reply_to_message_id": 344,
+   "text": [
+    "سیاست خارجی باید عوض بشه این راهش نیست ",
+    {
+     "type": "link",
+     "text": "https://t.me/c/347"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سیاست خارجی باید عوض بشه این راهش نیست "
+    },
+    {
+     "type": "link",
+     "text": "https://t.me/c/347"
+    }
+   ]
+  },
+  {
+   "id": 348,
+   "type": "message",
+   "date": "2022-10-24T09:50:43",
+   "date_unixtime": "1666605043",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "یارانه ها باید هدفمند بشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "یارانه ها باید هدفمند بشه"
+    }
+   ]
+  },
+  {
+   "id": 349,
+   "type": "message",
+   "date": "2022-10-24T09:51:40",
+   "date_unixtime": "1666605100",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "reply_to_message_id": 346,
+   "text": "حالا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا"
+    }
+   ]
+  },
+  {
+   "id": 350,
+   "type": "message",
+   "date": "2022-10-24T09:52:05",
+   "date_unixtime": "1666605125",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "به نظرم این تصمیم دولت عجولانه بود",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظرم این تصمیم دولت عجولانه بود"
+    }
+   ]
+  },
+  {
+   "id": 351,
+   "type": "message",
+   "date": "2022-10-24T09:54:10",
+   "date_unixtime": "1666605250",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خب"
+    }
+   ]
+  },
+  {
+   "id": 352,
+   "type": "message",
+   "date": "2022-10-24T09:55:09",
+   "date_unixtime": "1666605309",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "همه دارن درباره ش حرف میزنن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "همه دارن درباره ش حرف میزنن"
+    }
+   ]
+  },
+  {
+   "id": 353,
+   "type": "message",
+   "date": "2022-10-24T09:55:35",
+   "date_unixtime": "1666605335",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "مهاجرت جوونا داره بیشتر میشه موافق نیستم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مهاجرت جوونا داره بیشتر میشه موافق نیستم"
+    }
+   ]
+  },
+  {
+   "id": 354,
+   "type": "message",
+   "date": "2022-10-24T09:55:37",
+   "date_unixtime": "1666605337",
+   "from": "کاربر 6",
+   "from_id": "user3838240989",
+   "text": "ولی خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ولی خب"
+    }
+   ]
+  },
+  {
+   "id": 355,
+   "type": "message",
+   "date": "2022-10-24T09:56:13",
+   "date_unixtime": "1666605373",
+   "from": "کاربر 0",
+   "from_id": "user799854685",
+   "reply_to_message_id": 344,
+   "text": "به نظرم این تصمیم دولت عجولانه بود",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظرم این تصمیم دولت عجولانه بود"
+    }
+   ]
+  },
+  {
+   "id": 356,
+   "type": "message",
+   "date": "2022-10-24T09:56:15",
+   "date_unixtime": "1666605375",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "reply_to_message_id": 347,
+   "text": "حالا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حالا"
+    }
+   ]
+  },
+  {
+   "id": 357,
+   "type": "message",
+   "date": "2022-10-24T09:56:28",
+   "date_unixtime": "1666605388",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "راستش",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "راستش"
+    }
+   ]
+  },
+  {
+   "id": 358,
+   "type": "message",
+   "date": "2022-10-24T09:57:31",
+   "date_unixtime": "1666605451",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "اجاره خونه ها واقعا سرسام آوره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اجاره خونه ها واقعا سرسام آوره"
+    }
+   ]
+  },
+  {
+   "id": 359,
+   "type": "message",
+   "date": "2022-10-24T09:58:22",
+   "date_unixtime": "1666605502",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "فکر کنم دقیقا همین اتفاق برای منم افتاد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فکر کنم دقیقا همین اتفاق برای منم افتاد"
+    }
+   ]
+  },
+  {
+   "id": 360,
+   "type": "message",
+   "date": "2022-10-24T10:00:16",
+   "date_unixtime": "1666605616",
+   "from": "کاربر 3",
+   "from_id": "user731053079",
+   "text": "دیروز تو اخبار دیدم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دیروز تو اخبار دیدم"
+    }
+   ]
+  },
+  {
+   "id": 361,
+   "type": "message",
+   "date": "2022-10-24T10:00:30",
+   "date_unixtime": "1666605630",
+   "from": "کاربر 5",
+   "from_id": "user4445863920",
+   "text": "قیمت خودرو داخلی منطقی نیست ولی اینطوری نمیشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "قیمت خودرو داخلی منطقی نیست ولی اینطوری نمیشه"
+    }
+   ]
+  }
+ ]
+}

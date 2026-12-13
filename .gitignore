@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.venv/
+envs/
+.DS_Store
+.active_env
+.launcher_python
+.pytest_cache/
+
+# never commit real conversation data or anything derived from it
+data/real/
+data/*_crawl*/
+# any dataset sourced from real conversations
+data/real*/
+data/*_crawl*/
+data/*_groups_2*/
+data/demo_real*/
+**/exports/ChatExport_*/
+# ...but the small labelled synthetic demo set is meant to ship
+!data/sample/exports/
+!data/sample/exports/**
+*.env
+.env*
+secrets/
+connection.json
+*.key
+*.pem
